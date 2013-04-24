@@ -3,18 +3,16 @@
 * [Quickstart](Quickstart)
 
 # Forms
-* Creating Forms
+* [Creating Forms](Creating Forms)
 
 # Fields
-* Creating Fields
-* Text Fields
-* Text Fields
-* Text Areas
-* Checkboxes
-* Radios and Radio Buttons
-* Select Lists and List Options
-* Dictionary of Field Types
-* Dictionary of Field Methods
+* [Creating Fields](Creating Fields)
+* [Text Fields](Text Fields)
+* [Text Areas](Text Areas)
+* [Checkboxes](Checkboxes)
+* [Radio Buttons](Radio Buttons)
+* [Select Lists](Select Lists)
+* Table of Field Types
 
 # Conditions
 * Simple Conditions
