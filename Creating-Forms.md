@@ -1,4 +1,4 @@
-# The Form Class
+
 A Form is the basic object which you will always need to begin with a Flotilla form. Flotilla always starts with Form().
 
 ## Syntax
