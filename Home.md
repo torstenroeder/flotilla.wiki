@@ -1,6 +1,6 @@
 [What is Flotilla?](About)
-(Installation)
-Quickstart
+[Installation](Installation)
+[Quickstart](Quickstart)
 
 # Forms
 
