@@ -1,6 +1,5 @@
-[What is Flotilla?](What-is-this)
-About the Project
-Installation
+[What is Flotilla?](About)
+[Installation]
 Quickstart
 
 # Forms
