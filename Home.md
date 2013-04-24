@@ -12,21 +12,21 @@
 * [Checkboxes](Checkboxes)
 * [Radio Buttons](Radio Buttons)
 * [Select Lists](Select Lists)
-* Table of Field Types
+* [Table of Field Types](Table of Field Types)
 
 # Conditions
-* Simple Conditions
-* Combined Conditions
+* [Simple Conditions](Simple Conditions)
+* [Combined Conditions](Combined Conditions)
 
 # Buttons
-* Creating Buttons
-* Simple Buttons
-* Image Buttons
-* Dictionary of Button Types
+* [Creating Buttons](Creating Buttons)
+* [Simple Buttons](Simple Buttons)
+* [Image Buttons](Image Buttons)
+* [Table of Button Types](Table of Button Types)
 
 # Actions
-* Creating Actions
+* [Creating Actions](Creating Actions)
 
 # Customization
-* Modifying displayed text and titles
-* Modifying CSS attributes and classes
+* [Modifying displayed text and titles](Modifying displayed text and titles)
+* [Modifying CSS attributes and classes](Modifying CSS attributes and classes)
