@@ -1,4 +1,4 @@
-* [What is Flotilla?](About)
+* [What is Flotilla?](https://github.com/torstenroeder/flotilla/wiki/About)
 * [Installation](Installation)
 * [Quickstart](Quickstart)
 
