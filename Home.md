@@ -3,30 +3,30 @@
 * [Quickstart](wiki/Quickstart)
 
 # Forms
-* [Creating Forms](wiki/Creating_Forms)
+* [Creating Forms](wiki/CreatingForms)
 
 # Fields
-* [Creating Fields](wiki/Creating_Fields)
-* [Text Fields](wiki/Text_Fields)
-* [Text Areas](wiki/Text_Areas)
+* [Creating Fields](wiki/CreatingFields)
+* [Text Fields](wiki/TextFields)
+* [Text Areas](wiki/TextAreas)
 * [Checkboxes](wiki/Checkboxes)
-* [Radio Buttons](wiki/Radio_Buttons)
-* [Select Lists](wiki/Select_Lists)
-* [Table of Field Types](wiki/Field_Types)
+* [Radio Buttons](wiki/RadioButtons)
+* [Select Lists](wiki/SelectLists)
+* [Table of Field Types](wiki/FieldTypes)
 
 # Conditions
-* [Simple Conditions](Simple Conditions)
-* [Combined Conditions](Combined Conditions)
+* [Simple Conditions](wiki/SimpleConditions)
+* [Combined Conditions](wiki/CombinedConditions)
 
 # Buttons
-* [Creating Buttons](Creating Buttons)
-* [Simple Buttons](Simple Buttons)
-* [Image Buttons](Image Buttons)
-* [Table of Button Types](Table of Button Types)
+* [Creating Buttons](wiki/CreatingButtons)
+* [Simple Buttons](wiki/SimpleButtons)
+* [Image Buttons](wiki/ImageButtons)
+* [Table of Button Types](wiki/ButtonTypes)
 
 # Actions
-* [Creating Actions](Creating Actions)
+* [Creating Actions](wiki/CreatingActions)
 
 # Customization
-* [Modifying displayed text and titles](Modifying displayed text and titles)
-* [Modifying CSS attributes and classes](Modifying CSS attributes and classes)
+* [Modifying displayed text and titles](wiki/CustomTitles)
+* [Modifying CSS attributes and classes](wiki/CustomStyles)
