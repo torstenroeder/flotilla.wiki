@@ -1,6 +1,6 @@
-* [What is Flotilla?](../About)
-* [Installation](Installation)
-* [Quickstart](Quickstart)
+* [What is Flotilla?](wiki/About)
+* [Installation](wiki/Installation)
+* [Quickstart](wiki/Quickstart)
 
 # Forms
 * [Creating Forms](Creating Forms)
