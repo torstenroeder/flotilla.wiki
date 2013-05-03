@@ -11,7 +11,7 @@ The HTTP method is set to POST by default. The GET method is not really implemen
 
 ## Parameters
 
-**name (required)** - the name of your form
+**name (required)** - the name of your form. Will be used in <form id="...">, if no title is given (see below).
 
 **action** - the target URL. Default is $_SERVER['SCRIPT_NAME'].
 
