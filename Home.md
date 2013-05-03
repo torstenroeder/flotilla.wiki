@@ -1,6 +1,7 @@
 * [Introduction](wiki/introduction) - What is Flotilla?
 * [Examples](wiki/examples) - Who uses Flotilla?
 * [Installation](wiki/installation) - Installation Guide and Quickstart Example
+* [Changelog](Changelog)
 
 # Classes and Methods
 ## Forms
