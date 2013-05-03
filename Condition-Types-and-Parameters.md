@@ -1,10 +1,10 @@
     Field->addCondition ( type, parameter )
 
 ### type EXCLUDED_CHARS
-**parameter**: a string that contains the excluded characters.
+* **parameter**: a string that contains the excluded characters.
 
 ### type ALLOWED_CHARS
-**parameter**: a string that contains allowed characters, or one of the following:
+* **parameter**: a string that contains allowed characters, or one of the following:
 ALPHABETIC, ALPHANUMERIC, CIPHERS, NUMERIC, PHONE, DOMAIN, EMAIL, URL
 
 ### type FORMAT
@@ -24,6 +24,7 @@ ALPHABETIC, ALPHANUMERIC, CIPHERS, NUMERIC, PHONE, DOMAIN, EMAIL, URL
 ### type VALUE
 * **one parameter**: one of POSITIVE, NEGATIVE, NOTPOSITIVE, NOTNEGATIVE, NOTZERO
 * **two parameters**: GREATER_THAN + float number, LESS_THAN + float number, MIN + float number, MAX + float number, EQUALS + float number
+* examples: http://flotilla.elitepiraten.de/test_type.php
 
 ### type LENGTH
 * **two parameters**: MIN + float_number, MAX + float number, EQUALS + float number
