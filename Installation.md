@@ -10,10 +10,8 @@ Within this script, you can now use all Flotilla classes to create and evaluate 
 # Quickstart
 
 Assume you want a basic form where a user can submit a comment.
-All you have to do is now:
-Create a Flotilla instance,
-Add the desired form elements, and
-Run it:
+
+All you have to do is to create a Flotilla instance, add the desired form elements, and run it:
 
     $testform = new Form ('hello_world');
     $testform
