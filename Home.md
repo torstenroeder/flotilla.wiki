@@ -16,6 +16,7 @@
 * [Multiple Checkboxes](wiki/multiple-checkboxes)
 * [Radio Buttons](wiki/radiobuttons)
 * [Select Lists](wiki/select-lists)
+* [Multiple Select Lists](wiki/multiple-select-lists)
 * [Table of Field Types](wiki/field-types)
 
 ### Conditions
