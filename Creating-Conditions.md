@@ -2,7 +2,7 @@ Conditions determine how your fields interacts with user inputs. In most cases t
 
 ### Syntax
 
-Field->addCondition ( type, parameter )
+    Field->addCondition ( type, parameter )
 
 ### Description
 
