@@ -18,3 +18,5 @@ Creates a condition for the specified field.
     ->addField ('mail',TEXT)
       ->setLabel ('Your E-Mail Address')
         ->addCondition (FORMAT,EMAIL);
+
+http://flotilla.elitepiraten.de/test_conditions.php
