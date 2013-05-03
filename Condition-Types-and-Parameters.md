@@ -6,12 +6,17 @@
 ### type ALLOWED_CHARS
 * **parameter**: a string that contains allowed characters, or one of the following:
 ALPHABETIC, ALPHANUMERIC, CIPHERS, NUMERIC, PHONE, DOMAIN, EMAIL, URL
+* example: http://flotilla.elitepiraten.de/test_conditions.php
 
 ### type FORMAT
 * **parameter**: DOMAIN, EMAIL, WEBSITE
 
 ### type REGEX
 * **parameter**: a regular expression
+
+### type REPLACE
+* **two parameters**: a regular expression and a replacement string.
+* http://flotilla.elitepiraten.de/test_replace.php
 
 ### type TYPE
 * **parameter**: one of INTEGER, REAL
@@ -24,7 +29,7 @@ ALPHABETIC, ALPHANUMERIC, CIPHERS, NUMERIC, PHONE, DOMAIN, EMAIL, URL
 ### type VALUE
 * **one parameter**: one of POSITIVE, NEGATIVE, NOTPOSITIVE, NOTNEGATIVE, NOTZERO
 * **two parameters**: GREATER_THAN + float number, LESS_THAN + float number, MIN + float number, MAX + float number, EQUALS + float number
-* examples: http://flotilla.elitepiraten.de/test_type.php
+* example: http://flotilla.elitepiraten.de/test_type.php
 
 ### type LENGTH
 * **two parameters**: MIN + float_number, MAX + float number, EQUALS + float number
