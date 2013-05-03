@@ -10,7 +10,7 @@
 
 ### Fields
 * [Creating Fields](wiki/creating-fields)
-* [General Parameters and Methods](wiki/field-general)
+* [Common Parameters and Methods](wiki/field-common)
 * [Text Fields](wiki/text-fields)
 * [Text Areas](wiki/textareas)
 * [Checkboxes](wiki/checkboxes)
@@ -18,7 +18,6 @@
 * [Radio Buttons](wiki/radiobuttons)
 * [Select Lists](wiki/select-lists)
 * [Multiple Select Lists](wiki/multiple-select-lists)
-* [Table of Field Types](wiki/field-types)
 
 ### Conditions
 * [Simple Conditions](wiki/simple-conditions)
