@@ -1,9 +1,9 @@
 # Installation
 The current version is hosted at http://flotilla.elitepiraten.de. Please download it from there.
 
-Unpack the folder “flotilla” to a destination on your web directory. You must have PHP5 installed to make Flotilla work.
+Unpack the folder “flotilla” to a folder on your web directory. You must have PHP5 installed to make Flotilla work.
 
-Then, create a PHP script and include “flotilla/ini.php”, like this:
+Then, create a PHP script in the same folder and include “flotilla/ini.php”, like this:
 
     require_once 'flotilla/ini.php';
 
