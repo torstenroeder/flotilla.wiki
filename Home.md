@@ -25,9 +25,8 @@
 
 ### Buttons
 * [Creating Buttons](wiki/creating-buttons)
-* [Simple Buttons](wiki/simple-buttons)
 * [Image Buttons](wiki/image-buttons)
-* [Table of Button Types](wiki/button-types)
+* [Button Types](wiki/button-types)
 
 ### Actions
 * [Creating Actions](wiki/creating-actions)
