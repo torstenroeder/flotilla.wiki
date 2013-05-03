@@ -1,6 +1,6 @@
 This is the most important class for composing a form. A field is created by calling the `addField()` method and specifying its name and type. There are additional parameters that can vary from type to type, as there are individual methods for every field type. Some fields, like select lists and radio buttons, can also contain further elements.
 
-All field methods should be called from a _Form_ object.
+All field methods should be called from a `Form` object.
 
 ### Basic Syntax
 
