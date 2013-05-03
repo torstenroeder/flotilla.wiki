@@ -10,6 +10,7 @@ Creates a form object. You need to define a name for it, which will be used for 
 The HTTP method is set to POST by default. The GET method is not really implemented and will probably produce funny results.
 
 ## Parameters
+
 |$name     |the name of your form |required |no default              |
 |$action   |the target URL        |optional |$_SERVER['SCRIPT_NAME'] |
 |$method   |POST,GET              |optional |POST                    |
