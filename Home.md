@@ -1,34 +1,34 @@
 * [Introduction](wiki/introduction) - What is Flotilla?
-* [Examples](wiki/Examples) - Who uses Flotilla?
-* [Installation](wiki/Installation)
-* [Quickstart](wiki/Quickstart)
+* [Examples](wiki/examples) - Who uses Flotilla?
+* [Installation](wiki/installation)
+* [Quickstart](wiki/quickstart)
 
 # Classes and Methods
 ## Forms
 * [Creating Forms](wiki/creating-forms)
 
 ## Fields
-* [Creating Fields](wiki/CreatingFields)
-* [Text Fields](wiki/TextFields)
-* [Text Areas](wiki/TextAreas)
-* [Checkboxes](wiki/Checkboxes)
-* [Radio Buttons](wiki/RadioButtons)
-* [Select Lists](wiki/SelectLists)
-* [Table of Field Types](wiki/FieldTypes)
+* [Creating Fields](wiki/creating-fields)
+* [Text Fields](wiki/text-fields)
+* [Text Areas](wiki/textareas)
+* [Checkboxes](wiki/checkboxes)
+* [Radio Buttons](wiki/radiobuttons)
+* [Select Lists](wiki/select-lists)
+* [Table of Field Types](wiki/field-types)
 
 ## Conditions
-* [Simple Conditions](wiki/SimpleConditions)
-* [Combined Conditions](wiki/CombinedConditions)
+* [Simple Conditions](wiki/simple-conditions)
+* [Combined Conditions](wiki/combined-conditions)
 
 ## Buttons
-* [Creating Buttons](wiki/CreatingButtons)
-* [Simple Buttons](wiki/SimpleButtons)
-* [Image Buttons](wiki/ImageButtons)
-* [Table of Button Types](wiki/ButtonTypes)
+* [Creating Buttons](wiki/creating-buttons)
+* [Simple Buttons](wiki/simple-buttons)
+* [Image Buttons](wiki/image-buttons)
+* [Table of Button Types](wiki/button-types)
 
 ## Actions
-* [Creating Actions](wiki/CreatingActions)
+* [Creating Actions](wiki/creating-actions)
 
 ## Customization
-* [Modifying displayed text and titles](wiki/CustomTitles)
-* [Modifying CSS attributes and classes](wiki/CustomStyles)
+* [Modifying displayed text and titles](wiki/custom-titles)
+* [Modifying CSS attributes and classes](wiki/custom-styles)
