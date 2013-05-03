@@ -13,6 +13,7 @@
 * [Text Fields](wiki/text-fields)
 * [Text Areas](wiki/textareas)
 * [Checkboxes](wiki/checkboxes)
+* [Multiple Checkboxes](wiki/multiple-checkboxes)
 * [Radio Buttons](wiki/radiobuttons)
 * [Select Lists](wiki/select-lists)
 * [Table of Field Types](wiki/field-types)
