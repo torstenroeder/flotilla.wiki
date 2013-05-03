@@ -16,7 +16,7 @@ ALPHABETIC, ALPHANUMERIC, CIPHERS, NUMERIC, PHONE, DOMAIN, EMAIL, URL
 
 ### type REPLACE
 * **two parameters**: a regular expression and a replacement string.
-* http://flotilla.elitepiraten.de/test_replace.php
+* example: http://flotilla.elitepiraten.de/test_replace.php
 
 ### type TYPE
 * **parameter**: one of INTEGER, REAL
