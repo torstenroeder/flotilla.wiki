@@ -11,9 +11,9 @@ The HTTP method is set to POST by default. The GET method is not really implemen
 
 ## Parameters
 
-| $name     | the name of your form | required | no default              |
-| $action   | the target URL        | optional | $_SERVER['SCRIPT_NAME'] |
-| $method   | POST,GET              | optional | POST                    |
+| name     | the name of your form | required | no default              |
+| action   | the target URL        | optional | $_SERVER['SCRIPT_NAME'] |
+| method   | POST,GET              | optional | POST                    |
 
 ## Methods
 The following methods belong to the Form class and can be used for input/output actions.
