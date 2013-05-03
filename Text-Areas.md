@@ -1,4 +1,3 @@
-Text Areas
 ### Syntax
 
     Form->addField ( name, TEXTAREA [ , rows [ , required [ , default ] ] ] )
