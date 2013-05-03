@@ -14,6 +14,17 @@ Use addOption to add a checkbox to the field. You need to specify a value; label
 * **required** - One of (REQUIRED | OPTIONAL). Default is OPTIONAL.
 * **default** - the preselected options. An array with the corresponding values must be given. Default is NO_DEFAULT (NULL).
 
-### Example
+### Parameters for Checkboxes ###
+
+* **value** (required) - the value of that checkbox.
+* **label** (optional) - the label of your checkbox. Default is `value`.
+
+### Examples
+
+   ->addField ('favnum',MULTIPLE_CHECKBOX)
+     ->setLabel ('My favourite numbers are')
+       ->addOption (1)
+       ->addOption (2)
+       ->addOption (3);
 
 http://flotilla.elitepiraten.de/test_multiple.php
