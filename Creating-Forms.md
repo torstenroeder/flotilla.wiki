@@ -20,8 +20,8 @@ The HTTP method is set to POST by default. The GET method is not really implemen
 ### Methods
 The following methods belong to the Form class and can be used for input/output actions.
 
-evaluate () - Evaluates the user input, if any data was posted.
+**evaluate()** - Evaluates the user input, if any data was posted.
 
-HTMLOutput () - Returns a HTML output.
+**HTMLOutput()** - Returns a HTML output.
 
-run () - Evaluates the user input and returns a HTML output.
+**run ()** - Evaluates the user input and returns a HTML output.
