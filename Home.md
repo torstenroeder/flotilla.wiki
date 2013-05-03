@@ -3,11 +3,12 @@
 * [Installation](wiki/installation) - Installation Guide and Quickstart Example
 * [Changelog](Changelog)
 
-# Classes and Methods
-## Forms
+## Classes and Methods
+
+### Forms
 * [Creating Forms](wiki/creating-forms)
 
-## Fields
+### Fields
 * [Creating Fields](wiki/creating-fields)
 * [Text Fields](wiki/text-fields)
 * [Text Areas](wiki/textareas)
@@ -16,19 +17,19 @@
 * [Select Lists](wiki/select-lists)
 * [Table of Field Types](wiki/field-types)
 
-## Conditions
+### Conditions
 * [Simple Conditions](wiki/simple-conditions)
 * [Combined Conditions](wiki/combined-conditions)
 
-## Buttons
+### Buttons
 * [Creating Buttons](wiki/creating-buttons)
 * [Simple Buttons](wiki/simple-buttons)
 * [Image Buttons](wiki/image-buttons)
 * [Table of Button Types](wiki/button-types)
 
-## Actions
+### Actions
 * [Creating Actions](wiki/creating-actions)
 
-# Customization
+## Customization
 * [Modifying displayed text and titles](wiki/custom-titles)
 * [Modifying CSS attributes and classes](wiki/custom-styles)
