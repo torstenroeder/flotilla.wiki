@@ -13,3 +13,7 @@ Use addOption to add a checkbox to the field. You need to specify a value; label
 
 * **required** - One of (REQUIRED | OPTIONAL). Default is OPTIONAL.
 * **default** - the preselected options. An array with the corresponding values must be given. Default is NO_DEFAULT (NULL).
+
+### Example
+
+http://flotilla.elitepiraten.de/test_multiple.php
