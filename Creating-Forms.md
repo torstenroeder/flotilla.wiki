@@ -1,15 +1,15 @@
 A Form is the basic object which you will always need to begin with a Flotilla form. Flotilla always starts with Form().
 
-## Syntax
+### Syntax
 
     new Form ( name [ , action [ , method ] ] )
 
-## Description
+### Description
 Creates a form object. You need to define a name for it, which will be used for the HTML form name and id. By default, Flotilla will configure all scripts to return all submitted forms to themselves for further data evaluation, but you can also define a target address if you need to submit the form data to another address.
 
 The HTTP method is set to POST by default. The GET method is not really implemented and will probably produce funny results.
 
-## Parameters
+### Parameters
 
 **name (required)** - the name of your form. Will be inserted as @id in the form element and appear as form title by default.
 
@@ -17,7 +17,7 @@ The HTTP method is set to POST by default. The GET method is not really implemen
 
 **method** - one of [POST, GET].
 
-## Methods
+### Methods
 The following methods belong to the Form class and can be used for input/output actions.
 
 evaluate () - Evaluates the user input, if any data was posted.
