@@ -1,6 +1,7 @@
 ### Common Parameters
 
 * **name** (required) - the name of the field. Appears in HTML @id and HTML @name.
+* **type** (optional) - one of (TEXT | TEXTAREA | CHECKBOX | MULTIPLE_CHECKBOX | RADIO | SELECT | MULTIPLE_SELECT ). Default is TEXT.
 * **required** (optional) - One of (REQUIRED | OPTIONAL). Determines whether the field will be accepted without any value. Default is OPTIONAL.
 
 ### Common Methods
