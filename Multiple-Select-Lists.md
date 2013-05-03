@@ -1,0 +1,30 @@
+### Syntax
+
+    Form->addField ( name , MULTIPLE_SELECT [ , required [ , array:default ] ] )
+    Field->addOption ( value [ , label ] )
+
+### Description
+
+Creates a multiple select list. This is a child class of Field.
+
+Use addOption to create an option for the list. You need to specify a value; labels are optional. If no label is given, the value will be displayed. Submit NO_LABEL if you want nothing to be displayed.
+
+### Optional Parameters for Select Lists
+
+* **required** - One of (REQUIRED | OPTIONAL). Default is OPTIONAL.
+* **default** - The preselected list option, identified by its value. Default is NO_DEFAULT (NULL).
+
+### Parameters for List Options
+
+* **value** (required) - The option value.
+* **label** (optional) - the label of your radio button. Default is `value`.
+
+### Example
+
+    ->addField ('favnum',MULTIPLE_SELECT)
+      ->setLabel ('My favourite numbers are')
+        ->addOption (1)
+        ->addOption (2)
+        ->addOption (3);
+
+http://flotilla.elitepiraten.de/test_multiple.php
