@@ -20,8 +20,8 @@
 * [Multiple Select Lists](wiki/multiple-select-lists)
 
 ### Conditions
-* [Simple Conditions](wiki/simple-conditions)
-* [Combined Conditions](wiki/combined-conditions)
+* [Creating Conditions](wiki/creating-conditions)
+* [Condition Types and Parameters](wiki/condition-types-and-parameters)
 
 ### Buttons
 * [Creating Buttons](wiki/creating-buttons)
