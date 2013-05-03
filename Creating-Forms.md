@@ -10,16 +10,16 @@ Creates a form object. You need to define a name for it, which will be used for 
 ### Parameters
 
 * **name (required)** - the name of your form. Will be inserted as @id in the form element and appear as form title by default.
-
 * **action** - the target URL. Default is `$_SERVER['SCRIPT_NAME']`. Will be inserted as @action of the form element.
-
 * **method** - one of [POST, GET].
 
 ### Methods
 The following methods belong to the Form class and can be used for input/output actions.
 
 * **evaluate()** - Evaluates the user input, if any data was posted.
-
 * **HTMLOutput()** - Returns a HTML output.
-
 * **run ()** - Evaluates the user input and returns a HTML output.
+
+### Example
+
+http://flotilla.elitepiraten.de/test_common.php
