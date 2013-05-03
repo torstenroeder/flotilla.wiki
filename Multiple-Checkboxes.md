@@ -21,10 +21,10 @@ Use addOption to add a checkbox to the field. You need to specify a value; label
 
 ### Examples
 
-   ->addField ('favnum',MULTIPLE_CHECKBOX)
-     ->setLabel ('My favourite numbers are')
-       ->addOption (1)
-       ->addOption (2)
-       ->addOption (3);
+    ->addField ('favnum',MULTIPLE_CHECKBOX)
+      ->setLabel ('My favourite numbers are')
+        ->addOption (1)
+        ->addOption (2)
+        ->addOption (3);
 
 http://flotilla.elitepiraten.de/test_multiple.php
