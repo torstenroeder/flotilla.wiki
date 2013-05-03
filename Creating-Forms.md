@@ -11,9 +11,9 @@ The HTTP method is set to POST by default. The GET method is not really implemen
 
 ## Parameters
 
-**name (required)** - the name of your form. Will be used in \<form id="..."\> and appear as form title by default.
+**name (required)** - the name of your form. Will be inserted as @id in the form element and appear as form title by default.
 
-**action** - the target URL. Default is $_SERVER['SCRIPT_NAME'].
+**action** - the target URL. Default is $_SERVER['SCRIPT_NAME']. Will be inserted as @action of the form element.
 
 **method** - one of [POST, GET].
 
