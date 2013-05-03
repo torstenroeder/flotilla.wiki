@@ -1,11 +1,11 @@
-* [Introduction](wiki/Introduction) - What is Flotilla?
+* [Introduction](wiki/introduction) - What is Flotilla?
 * [Examples](wiki/Examples) - Who uses Flotilla?
 * [Installation](wiki/Installation)
 * [Quickstart](wiki/Quickstart)
 
 # Classes and Methods
 ## Forms
-* [Creating Forms](wiki/CreatingForms)
+* [Creating Forms](wiki/creating-forms)
 
 ## Fields
 * [Creating Fields](wiki/CreatingFields)
