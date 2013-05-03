@@ -2,7 +2,7 @@ This is the most important class for composing a form. A field is created by cal
 
 All field methods should be called from a `Form` object.
 
-### Basic Syntax
+### Syntax
 
     Form->addField ( name, type [ , parameter1 [ , parameter2 … ] ] )
 
