@@ -30,6 +30,7 @@
 
 ### Actions
 * [Creating Actions](wiki/creating-actions)
+* [Action Types](wiki/action-types)
 
 ## Customization
 * [Modifying displayed text and titles](wiki/custom-titles)
