@@ -1,5 +1,5 @@
 # Installation
-The current version is hosted at (http://flotilla.elitepiraten.de).
+The current version is hosted at http://flotilla.elitepiraten.de.
 
 Copy the folder “flotilla” to a destination on your web directory. You must have PHP5 installed to make Flotilla work.
 
