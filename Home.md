@@ -29,6 +29,6 @@
 ## Actions
 * [Creating Actions](wiki/creating-actions)
 
-## Customization
+# Customization
 * [Modifying displayed text and titles](wiki/custom-titles)
 * [Modifying CSS attributes and classes](wiki/custom-styles)
