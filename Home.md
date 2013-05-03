@@ -1,4 +1,5 @@
-* [What is Flotilla?](wiki/About)
+* [Introduction](wiki/Introduction)
+* [Who uses Flotilla](wiki/Examples)
 * [Installation](wiki/Installation)
 * [Quickstart](wiki/Quickstart)
 
