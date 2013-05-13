@@ -17,6 +17,4 @@ See Dictionary of Action Types for a list of types and parameters.
 
 ### Examples
 
-* http://flotilla.elitepiraten.de/test_buttons.php
-* http://flotilla.elitepiraten.de/test_imagebuttons.php
-
+try it here: http://flotilla.elitepiraten.de/
