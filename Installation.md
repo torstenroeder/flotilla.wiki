@@ -1,6 +1,6 @@
 ### Download
 
-Download the zipped file of this repository from [[archive/master.zip]](../archive/master.zip).
+Download the zipped file of this repository from [archive/master.zip](../archive/master.zip).
 
 Unpack the contained folder “flotilla” to a folder on your web directory. You must have PHP5 installed to make Flotilla work.
 
