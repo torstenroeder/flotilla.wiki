@@ -1,19 +1,19 @@
 Flotilla allows to create a variety of standard buttons and also customized buttons with individual texts and icons.
 
-## Syntax
+### Syntax
 
     Form->addButton ( type [, label ] )
 
-## Description
+### Description
 
 Creates a button.
 
-## Parameters
+### Parameters
 
 * **type** (required): the function of your button
 * **label**: the text on your button
 * **default**: depends on type
 
-## Examples
+### Examples
 
 here: http://flotilla.elitepiraten.de/test_buttons.php
