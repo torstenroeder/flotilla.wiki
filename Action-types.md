@@ -1,7 +1,3 @@
-Dictionary of Action Types
-TYPE
-FUNCTION
-
 * **REDIRECT**: Redirects to a URL after the form has been successfully submitted and evaluated.
 * **DATABASE**: Writes all submitted form data to a database.
 * **DATAFILE**: Writes all submitted form data to a textfile.
