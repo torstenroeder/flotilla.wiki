@@ -1,6 +1,6 @@
 ### Download
 
-Download the current version directly from the GitHub repository: [archive/master.zip](../archive/master.zip)
+Download the current version directly from the GitHub repository: [flotilla-master.zip](../archive/master.zip)
 
 Unpack the contained folder “flotilla” to a folder on your web directory. You must have PHP5 installed to make Flotilla work.
 
