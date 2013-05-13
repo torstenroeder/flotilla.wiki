@@ -1,8 +1,8 @@
 ### Download
 
-The current version is hosted at http://flotilla.elitepiraten.de. Please download it from there.
+Download the zipped file of this repository from [[archive/master.zip]](archive/master.zip).
 
-Unpack the folder “flotilla” to a folder on your web directory. You must have PHP5 installed to make Flotilla work.
+Unpack the contained folder “flotilla” to a folder on your web directory. You must have PHP5 installed to make Flotilla work.
 
 ### Initialisation
 
