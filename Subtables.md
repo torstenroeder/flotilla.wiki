@@ -12,7 +12,7 @@ The field name must correspond exactly to the subtable name.
 ### Optional Parameters
 
 * **subtable_key_column** - the key column of the target table (usually an ID).
-* **subtable_value_column** - the value column of the target table. Can also contain an array with multiple column names.
+* **subtable_value_column** - the value column of the target table. Can also contain an array with one or more column names.
 * **required** - one of (OPTIONAL | REQUIRED). Default is OPTIONAL.
 
 ### addRelation Parameters
