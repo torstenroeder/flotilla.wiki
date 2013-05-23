@@ -17,6 +17,7 @@
 * [Radio Buttons](wiki/radiobuttons)
 * [Select Lists](wiki/select-lists)
 * [Multiple Select Lists](wiki/multiple-select-lists)
+* [Subtables](wiki/subtables)
 
 #### Conditions
 * [Creating Conditions](wiki/creating-conditions)
