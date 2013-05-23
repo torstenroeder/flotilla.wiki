@@ -1,7 +1,8 @@
 ### Syntax
 
-    Form->addField ( name , SELECT [ , required [ , default ] ] )
-    Field->addOption ( value [ , label ] )
+    Form->addField ( name, SELECT [, required [, default ] ] )
+    Field->addOption ( value [, label ] )
+    Field->addOptionsFromTable ( table, value_column, title_column [, where_statement [, db_connection]] )
 
 ### Description
 
@@ -14,10 +15,26 @@ Use addOption to create a select list option. You need to specify a value; label
 * **required** - One of (REQUIRED | OPTIONAL). Default is OPTIONAL.
 * **default** - the preselected list option, identified by its value. Default is NO_DEFAULT (NULL).
 
-### Parameters for List Options
+### addOption parameters
 
 * **value** (required) - the option value.
 * **label** (optional) - the label of your radio button. Default is `value`.
+
+### addOptionsFromTable parameters
+
+* **table**: a table from which to import options.
+* **value_column**: the column to be inserted as field value (usually an ID).
+* **title_column**: the column to displayed in the title. Can also be a compound value, like "concat(firstname,' ',lastname)".
+* **where_statement**: a SQL WHERE statement for filtering a table column.
+* **db_connection**: a database handler.
+
+example:
+
+    addOption ('contacts','contact_id','contact_name','`contact_name` LIKE 'A*', $db_connection);
+
+remark: if you use the 5th parameter, a database connection must be declared before.
+
+    $db_connection = mysql_connect('example.com', 'mysql_user', 'mysql_password');
 
 ### Example
 
