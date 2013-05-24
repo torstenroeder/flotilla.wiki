@@ -11,6 +11,7 @@
 * [Creating Fields](wiki/creating-fields)
 * [Common Parameters and Methods](wiki/common-field-parameters-and-methods)
 * [Text Fields](wiki/text-fields)
+* [Protected Text Fields](wiki/protected-text-fields)
 * [Text Areas](wiki/textareas)
 * [Checkboxes](wiki/checkboxes)
 * [Multiple Checkboxes](wiki/multiple-checkboxes)
