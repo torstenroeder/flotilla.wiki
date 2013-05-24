@@ -13,6 +13,9 @@ Creates a form object. You need to define a name for it, which will be used for 
 * **action** - the target URL. Default is `$_SERVER['SCRIPT_NAME']`. Will be inserted as @action of the form element.
 * **method** - one of [POST, GET].
 
+### Hints
+If you use POST method, any GET parameter that corresponds to a field name will be used to pre-fill the fields.
+
 ### Methods
 The following methods belong to the Form class and can be used for input/output actions.
 
