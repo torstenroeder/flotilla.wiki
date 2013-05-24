@@ -33,6 +33,10 @@
 * [Creating Actions](wiki/creating-actions)
 * [Action Types](wiki/action-types)
 
+### Development
+
+* [Debug Log](wiki/debug-log)
+
 ### Customization
 * [Modifying displayed text and titles](wiki/custom-titles)
 * [Modifying CSS attributes and classes](wiki/custom-styles)
