@@ -1,35 +1,39 @@
     Field->addCondition ( type, parameter )
 
-### type EXCLUDED_CHARS
+### EXCLUDED_CHARS
 * **parameter**: a string that contains the excluded characters.
 
-### type ALLOWED_CHARS
+### ALLOWED_CHARS
 * **parameter**: a string that contains allowed characters, or one of the following:
 ALPHABETIC, ALPHANUMERIC, CIPHERS, NUMERIC, PHONE, DOMAIN, EMAIL, URL
 * example: http://flotilla.elitepiraten.de/test_conditions.php
 
-### type FORMAT
+### FORMAT
 * **parameter**: DOMAIN, EMAIL, WEBSITE
 
-### type REGEX
+### REGEX
 * **parameter**: a regular expression
 
-### type REPLACE
+### REPLACE
 * **two parameters**: a regular expression and a replacement string.
 * example: http://flotilla.elitepiraten.de/test_replace.php
 
-### type TYPE
+### FETCH
+* **three parameters**: a regular expression, a replacement string and a field name.
+* example: http://flotilla.elitepiraten.de/test_replace.php
+
+### TYPE
 * **parameter**: one of INTEGER, REAL
 
-### type DATE
+### DATE
 * **parameter**: a regular expression or one of the following:
 * ENGLISH: corresponds to m/d/yy or mm/dd/yyyy
 * GERMAN: corresponds to d.m.yy or dd.mm.yyyy
 
-### type VALUE
+### VALUE
 * **one parameter**: one of POSITIVE, NEGATIVE, NOTPOSITIVE, NOTNEGATIVE, NOTZERO
 * **two parameters**: GREATER_THAN + float number, LESS_THAN + float number, MIN + float number, MAX + float number, EQUALS + float number
 * example: http://flotilla.elitepiraten.de/test_type.php
 
-### type LENGTH
+### LENGTH
 * **two parameters**: MIN + float_number, MAX + float number, EQUALS + float number
