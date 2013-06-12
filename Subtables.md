@@ -7,7 +7,7 @@
 
 Creates a one-line text input field that can be connected to a subtable. This is a child class of Field.
 
-The field name must correspond exactly to the subtable name.
+The field *subtable_key_column* must correspond exactly to the subtable name.
 
 ### Optional Parameters
 
