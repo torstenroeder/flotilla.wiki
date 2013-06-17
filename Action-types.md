@@ -1,5 +1,5 @@
 * **REDIRECT**: Redirects to a URL after the form has been successfully submitted and evaluated.
-* **DATABASE**: Writes all submitted form data to a database.
+* **DATABASE**: Writes all submitted form data to a database. Accepts two parameters: (1) name of the table (2) AUTOINSERT or NO_AUTOINSERT (default) which determines wheter new relational entries will be inserted or not.
 * **DATAFILE**: Writes all submitted form data to a textfile.
 * **SENDMAIL**: Not yet implemented.
 * **SESSION**: Writes all submitted form data to the current session.
