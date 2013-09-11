@@ -1,6 +1,6 @@
 ### Syntax
 
-    Form->addField ( name , MULTISELECT [ , required [ , array:default ] ] )
+    Form->addField ( name , MULTISELECT [, size [, required [, array:default ]] )
     Field->addOption ( value [ , label ] )
 
 ### Description
@@ -11,6 +11,7 @@ Use addOption to create an option for the list. You need to specify a value; lab
 
 ### Optional Parameters for Select Lists
 
+* **size** - The size of the select list, or: how many options are visible without scrolling. Default is 5.
 * **required** - One of (REQUIRED | OPTIONAL). Default is OPTIONAL.
 * **default** - The preselected list option, identified by its value. Default is NO_DEFAULT (NULL).
 
@@ -21,7 +22,7 @@ Use addOption to create an option for the list. You need to specify a value; lab
 
 ### Example
 
-    ->addField ('favnum',MULTIPLE_SELECT)
+    ->addField ('favnum',MULTISELECT)
       ->setLabel ('My favourite numbers are')
         ->addOption (1)
         ->addOption (2)
