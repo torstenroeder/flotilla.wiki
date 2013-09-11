@@ -21,7 +21,7 @@ Use addOption to add a checkbox to the field. You need to specify a value; label
 
 ### Examples
 
-    ->addField ('favnum',MULTIPLE_CHECKBOX)
+    ->addField ('favnum',MULTICHECKBOX)
       ->setLabel ('My favourite numbers are')
         ->addOption (1)
         ->addOption (2)
