@@ -7,7 +7,7 @@
 
 Creates a multiple select list. This is a child class of Field. (Note: You can also enter MULTIPLE_SELECT as type.)
 
-Use `addOption` to create an option for the list. You need to specify a `value` for the option; `label` is optional. If no label is given, the value will be displayed by default. Enter `NO_LABEL` if you want nothing to be displayed.
+Use `addOption` to create options for the list.
 
 ### Optional Parameters for Select Lists
 
@@ -18,7 +18,7 @@ Use `addOption` to create an option for the list. You need to specify a `value` 
 ### Parameters for List Options
 
 * **value** (required) - The option value.
-* **label** (optional) - the label of your radio button. Default is `value`.
+* **label** (optional) - the label of your radio button. If no label is given, it is set to `value` by default. Enter `NO_LABEL` if you want nothing to be displayed.
 
 ### Example
 
