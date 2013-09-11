@@ -10,9 +10,7 @@ Syntax before 2013-09-11:
 
 ### Description
 
-Creates a multiple select list. This is a child class of Field. (Note: You can also enter MULTIPLE_SELECT as type.)
-
-Use `addOption` to create options for the list.
+Creates a multiple select list. You can use `addOption` to create options for the list.
 
 ### Optional Parameters for Select Lists
 
