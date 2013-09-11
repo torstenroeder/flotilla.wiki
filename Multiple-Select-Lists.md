@@ -14,7 +14,7 @@ Creates a multiple select list. You can use `addOption` to create options for th
 
 ### Optional Parameters for Select Lists
 
-* **size** - The size of the select list, or: how many options are visible without scrolling. Default is _AUTOSIZE_ (= equal to the number of options, maximum of _AUTOSIZE_LIMIT_, which is set to 10 by default).
+* **size** - The size of the select list, or: how many options are visible without scrolling. Default is _AUTOSIZE_ (= equal to the number of options, limited to _FLO_MULTISELECT_MAX_AUTOSIZE_, which is set to 10 by default).
 * **required** - One of (REQUIRED | OPTIONAL). Default is OPTIONAL.
 * **default** - The preselected list option, identified by its value. Default is NO_DEFAULT (NULL).
 
