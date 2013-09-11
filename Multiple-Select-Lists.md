@@ -7,7 +7,7 @@
 
 Creates a multiple select list. This is a child class of Field. (Note: You can also enter MULTIPLE_SELECT as type.)
 
-Use **addOption** to create an option for the list. You need to specify a _value_; a _label_ is optional. If no label is given, the value will be displayed by default. Submit NO_LABEL if you want nothing to be displayed.
+Use `addOption` to create an option for the list. You need to specify a `value`; `label` is optional. If no label is given, the value will be displayed by default. Submit NO_LABEL if you want nothing to be displayed.
 
 ### Optional Parameters for Select Lists
 
