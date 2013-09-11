@@ -11,7 +11,7 @@ Use addOption to create an option for the list. You need to specify a value; lab
 
 ### Optional Parameters for Select Lists
 
-* **size** - The size of the select list, or: how many options are visible without scrolling. Default is 5.
+* **size** - The size of the select list, or: how many options are visible without scrolling. Default is AUTOSIZE (= equal to the number of options, maximum of AUTOSIZE_LIMIT, which is set to 10 by default).
 * **required** - One of (REQUIRED | OPTIONAL). Default is OPTIONAL.
 * **default** - The preselected list option, identified by its value. Default is NO_DEFAULT (NULL).
 
