@@ -3,11 +3,16 @@
     Form->addField ( name , MULTICHECKBOX [ , required [ , array:default ] ] )
     Field->addOption ( value [ , label ] )
 
+Syntax before 2013-09-11:
+
+    Form->addField ( name , MULTIPLE_CHECKBOX [ , required [ , array:default ] ] )
+    Field->addOption ( value [ , label ] )
+
 ### Description
 
-Creates a multiple checkbox. This is a child class of Field. (Note: You can also enter MULTIPLE_CHECKBOX as type.)
+Creates a multiple checkbox. This is a child class of Field.
 
-Use addOption to add a checkbox to the field. You need to specify a value; labels are optional. If no label is given, the value will be displayed. Submit NO_LABEL if you want nothing to be displayed.
+Use addOption to add a checkbox to the field.
 
 ### Optional Parameters
 
@@ -17,7 +22,7 @@ Use addOption to add a checkbox to the field. You need to specify a value; label
 ### Parameters for Checkboxes ###
 
 * **value** (required) - the value of that checkbox.
-* **label** (optional) - the label of your checkbox. Default is `value`.
+* **label** (optional) - the label of your checkbox. If no label is given, the value will be displayed by default. Submit NO_LABEL if you want nothing to be displayed.
 
 ### Examples
 
