@@ -1,11 +1,11 @@
 ### Syntax
 
-    Form->addField ( name , MULTIPLE_SELECT [ , required [ , array:default ] ] )
+    Form->addField ( name , MULTISELECT [ , required [ , array:default ] ] )
     Field->addOption ( value [ , label ] )
 
 ### Description
 
-Creates a multiple select list. This is a child class of Field.
+Creates a multiple select list. This is a child class of Field. (Note: You can also enter MULTIPLE_SELECT as type.)
 
 Use addOption to create an option for the list. You need to specify a value; labels are optional. If no label is given, the value will be displayed. Submit NO_LABEL if you want nothing to be displayed.
 
