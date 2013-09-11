@@ -3,7 +3,7 @@
     Form->addField ( name , MULTISELECT [, size [, required [, array:default ]]] )
     Field->addOption ( value [ , label ] )
 
-old syntax:
+Syntax before 2013-09-11:
 
     Form->addField ( name , MULTIPLE_SELECT [, required [, array:default ]] )
     Field->addOption ( value [ , label ] )
