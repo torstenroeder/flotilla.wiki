@@ -4,6 +4,7 @@
     Field->addOption ( value [ , label ] )
 
 old syntax:
+
     Form->addField ( name , MULTIPLE_SELECT [, required [, array:default ]] )
     Field->addOption ( value [ , label ] )
 
