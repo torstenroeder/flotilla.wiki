@@ -1,6 +1,6 @@
 ### Syntax
 
-    Form->addField ( name , MULTISELECT [, size = AUTOSIZE [, required = OPTIONAL [, default = NULL ]]] )
+    Form->addField ( name , MULTISELECT [, size = AUTOSIZE [, required = OPTIONAL [, default = NO_DEFAULT ]]] )
     Field->addOption ( value [ , label ] )
 
 Syntax before 2013-09-11:
