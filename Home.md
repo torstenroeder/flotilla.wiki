@@ -15,7 +15,7 @@
 * [Text Areas](wiki/textareas)
 * [Checkboxes](wiki/checkboxes)
 * [Multiple Checkboxes](wiki/multiple-checkboxes)
-* [Radio Buttons](wiki/radiobuttons)
+* [Radio Buttons](wiki/radio-buttons)
 * [Select Lists](wiki/select-lists)
 * [Multiple Select Lists](wiki/multiple-select-lists)
 * [Subtables](wiki/subtables)
