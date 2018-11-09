@@ -24,7 +24,7 @@ Use addOption to create a select list option. You need to specify a value; label
 
 * **table**: a table from which to import options.
 * **value_column**: the column to be inserted as field value (usually an ID).
-* **title_column**: the column to displayed in the title. Can also be a compound value, like "concat(firstname,' ',lastname)". Important: Column names with whitespace need to be written in `...`.
+* **title_column**: the column to displayed in the title. Can also be a compound value, like "concat(firstname,' ',lastname)". Important: Column names with whitespace need to be written in \`...\`.
 * **where_statement**: a SQL WHERE statement for filtering a table column.
 * **db_connection**: a database handler.
 
