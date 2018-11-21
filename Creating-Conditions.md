@@ -19,4 +19,4 @@ Creates a condition for the specified field.
       ->setLabel ('Your E-Mail Address')
         ->addCondition (FORMAT,EMAIL);
 
-more examples: http://flotilla.elitepiraten.de/test_conditions.php
+more examples: http://flotilla.elitepiraten.de/conditions.php
