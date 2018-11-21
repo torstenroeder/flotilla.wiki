@@ -25,4 +25,4 @@ The following methods belong to the Form class and can be used for input/output 
 
 ### Example
 
-http://flotilla.elitepiraten.de/test_common.php
+http://flotilla.elitepiraten.de/common.php
