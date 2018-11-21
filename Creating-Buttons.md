@@ -16,4 +16,4 @@ Creates a button.
 
 ### Examples
 
-here: http://flotilla.elitepiraten.de/test_buttons.php
+here: http://flotilla.elitepiraten.de/buttons.php
