@@ -16,11 +16,11 @@ ALPHABETIC, ALPHANUMERIC, CIPHERS, NUMERIC, PHONE, DOMAIN, EMAIL, URL
 
 ### REPLACE
 * **two parameters**: a regular expression and a replacement string.
-* example: http://flotilla.elitepiraten.de/test_replace.php
+* example: http://flotilla.elitepiraten.de/replace.php
 
 ### FETCH
 * **three parameters**: a regular expression, a replacement string and a field name.
-* example: http://flotilla.elitepiraten.de/test_replace.php
+* example: http://flotilla.elitepiraten.de/replace.php
 
 ### TYPE
 * **parameter**: one of INTEGER, REAL
