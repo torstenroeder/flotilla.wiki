@@ -17,4 +17,4 @@ Creates a checkbox field. This is a child class of Field.
     ->addField ('happy',CHECKBOX)
      ->setLabel ('Are you happy?');
 
-http://flotilla.elitepiraten.de/test_checkboxes.php
+http://flotilla.elitepiraten.de/checkboxes.php
